@@ -91,6 +91,3 @@ User Prompt → Ollama (with tools) → Function Calls → Execute → Loop → 
 3. Agent executes tools, returns results
 4. Loop continues until model provides final answer
 
-## 📝 License
-
-MIT
